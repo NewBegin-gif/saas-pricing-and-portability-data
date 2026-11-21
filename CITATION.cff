@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "Cite this dataset when using the price changes."
+title: "Verified SaaS plan price changes, November 2026"
+type: dataset
+authors:
+  - name: "AIBuilder Marketplace Research"
+version: "2026-11"
+date-released: "2026-11-21"
+doi: 10.5281/zenodo.24415442
+license: CC-BY-4.0
+url: "https://aibuildermarketplace.com/pricewatch/changes-2026-11/"
+references:
+  - type: data
+    title: "Report 08: can you get your data out of a SaaS tool?"
+    authors:
+      - name: "AIBuilder Marketplace Research"
+    version: "2026-11-19"
+    doi: "10.5281/zenodo.24387818"
