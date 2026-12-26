@@ -12,6 +12,12 @@ The capture times give the dates we observed the prices. They do not establish t
 
 Run `python3 recalculate.py` with Python 3. The script reads the bundled CSV, prints each recalculated percentage and exits with an error if a value differs from the reported percentage.
 
+## What plans include: December 2026
+
+`usage-changes-2026-12.csv` records changes in what a plan includes, such as credits, seats, storage and trial terms: 22 changes at 21 tools. Eight plans include less for the same price, nine include more, and five changed both price and contents. Every row links to the archived page, so you can check the earlier value yourself.
+
+Archived on Zenodo: [doi.org/10.5281/zenodo.25659236](https://doi.org/10.5281/zenodo.25659236). Method and notes: [Usage Watch](https://aibuildermarketplace.com/usage-watch/), read 26 December 2026.
+
 ## SaaS data portability
 
 The companion dataset is *Report 08: can you get your data out of a SaaS tool?*, edition 2026-11-19. The version DOI gives access to its data and documentation. [Zenodo dataset](https://doi.org/10.5281/zenodo.24387818), accessed 21 November 2026.
@@ -19,6 +25,7 @@ The companion dataset is *Report 08: can you get your data out of a SaaS tool?*,
 ## Files
 
 - `price-changes-2026-11.csv` is the source report's CSV, in UTF-8. Quoted evidence fields can span several lines.
+- `usage-changes-2026-12.csv` is the Usage Watch CSV of December 2026, in UTF-8.
 - `CITATION.cff` contains citation details for the pricing data and the DOI of the portability study.
 - `LICENSE` contains the CC BY 4.0 legal text.
 

@@ -16,3 +16,9 @@ references:
       - name: "AIBuilder Marketplace Research"
     version: "2026-11-19"
     doi: "10.5281/zenodo.24387818"
+  - type: data
+    title: "What SaaS plans added or cut, December 2026"
+    authors:
+      - name: "AIBuilder Marketplace Research"
+    version: "2026-12"
+    doi: "10.5281/zenodo.25659236"
